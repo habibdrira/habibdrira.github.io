@@ -42,7 +42,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         }
       ],
       "seoDescription": "Habib Drira, ingénieur Cloud & DevOps à Tunis. Découvrez mes projets en automatisation, CI/CD, Docker, Kubernetes et infrastructure cloud.",
-      "cvUrl": "/cv.pdf",
+      "cvUrl": "/Habib_Drira_CV.pdf",
       "portraitUrl": "/portrait.png"
     },
     "projects": [
@@ -838,7 +838,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         }
       ],
       "seoDescription": "Habib Drira, Cloud & DevOps engineer in Tunis. Explore my work in automation, CI/CD, Docker, Kubernetes and cloud infrastructure.",
-      "cvUrl": "/cv.pdf",
+      "cvUrl": "/Habib_Drira_CV.pdf",
       "portraitUrl": "/portrait.png"
     },
     "projects": [
