@@ -47,6 +47,30 @@ export const contentData: Record<Locale, LocaleContent> = {
     },
     "projects": [
       {
+        "id": "project-cloudvault-gitops-platform",
+        "slug": "cloudvault-gitops-platform",
+        "title": "Plateforme Cloud-Native GitOps, DevSecOps & SRE (CloudVault)",
+        "category": "GitOps & DevSecOps · Kubernetes",
+        "year": "2026",
+        "description": "Plateforme documentaire d’entreprise haute résilience, orchestrée selon les principes GitOps et SRE de bout en bout.\n\nProvisionnement d’un cluster Kubernetes (K3s) multi-nœuds et d’un stockage S3/IAM via Ansible et Terraform (Remote State S3, chiffrement AES256, FinOps), orchestré en GitOps par Argo CD (App-of-Apps). Mise en œuvre de la haute disponibilité (HPA, PDB), d’une sécurité Zero-Trust (NetworkPolicies default-deny, conteneurs Go Distroless, scan CI Trivy 0-CVE) et de l’observabilité SRE (Prometheus, Grafana Golden Signals).",
+        "technologies": [
+          { "name": "Kubernetes" },
+          { "name": "Argo CD" },
+          { "name": "Terraform" },
+          { "name": "Ansible" },
+          { "name": "Go" },
+          { "name": "Prometheus" },
+          { "name": "Grafana" },
+          { "name": "Trivy" },
+          { "name": "GitHub Actions" },
+          { "name": "LocalStack" }
+        ],
+        "visual": "kubernetes",
+        "repository": "https://github.com/habibdrira/cloudvault-gitops-platform",
+        "featured": true,
+        "order": 1
+      },
+      {
         "id": "project-plateforme-devops",
         "slug": "plateforme-devops",
         "title": "Plateforme CI/CD et déploiement automatisé",
@@ -81,8 +105,9 @@ export const contentData: Record<Locale, LocaleContent> = {
         ],
         "visual": "pipeline",
         "website": "https://deployarc.tech/",
+        "repository": "https://github.com/deployarc/deployarc",
         "featured": true,
-        "order": 1
+        "order": 2
       },
       {
         "id": "project-crm-kubernetes",
@@ -114,7 +139,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "kubernetes",
         "repository": "https://github.com/Habibdrira/CRM-system-go-microservices",
         "featured": true,
-        "order": 2
+        "order": 3
       },
       {
         "id": "project-docker-control-panel",
@@ -143,7 +168,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/Habibdrira/saas-control-panel",
         "featured": true,
-        "order": 3
+        "order": 4
       },
       {
         "id": "project-cloud-prive-openstack",
@@ -151,7 +176,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "title": "Infrastructure cloud privée OpenStack",
         "category": "Infrastructure · OpenStack",
         "year": "Lab",
-        "description": "Déploiement d’une infrastructure cloud privée OpenStack avec DevStack sur Ubuntu Server. La configuration couvre Keystone pour l’identité, Nova pour le calcul, Neutron pour le réseau, Glance pour les images et Cinder pour le stockage.\n\nLe projet comprend la création des réseaux, sous-réseaux, routeurs, groupes de sécurité et volumes, puis le déploiement de machines virtuelles réparties entre plusieurs projets. Des automatisations avec Terraform et Ansible complètent la gestion de l’infrastructure selon une approche Infrastructure as Code.",
+        "description": "Déploiement distribué d'un Cloud privé multi-tenant avec séparation des plans de contrôle et de calcul (Keystone, Nova, Neutron, Glance, Cinder).\n\nAutomatisation de l'installation et de la configuration des services via des playbooks et des rôles Ansible. Implémentation du routage réseau virtuel et de l'isolation inter-projets sous Open vSwitch (OVS) avec hyperviseur KVM.",
         "technologies": [
           {
             "name": "OpenStack"
@@ -160,7 +185,7 @@ export const contentData: Record<Locale, LocaleContent> = {
             "name": "Ubuntu Server"
           },
           {
-            "name": "DevStack"
+            "name": "Ansible"
           },
           {
             "name": "Neutron"
@@ -174,7 +199,45 @@ export const contentData: Record<Locale, LocaleContent> = {
         ],
         "visual": "cloud",
         "featured": true,
-        "order": 4
+        "order": 5
+      },
+      {
+        "id": "project-k8s-cluster-bootstrap-ansible",
+        "slug": "k8s-cluster-bootstrap-ansible",
+        "title": "Déploiement automatisé de cluster Kubernetes avec Ansible",
+        "category": "Infrastructure as Code · Kubernetes",
+        "year": "2026",
+        "description": "Déploiement automatisé et 100 % idempotent d’un cluster Kubernetes multi-nœuds (1 Master + N Workers) en production avec Ansible.\n\nAutomatisation complète de la configuration système Linux (modules kernel, sysctl, swap), installation du runtime Docker et de cri-dockerd, initialisation du control-plane via kubeadm, intégration du plugin réseau CNI Calico et du provisionneur de stockage dynamique Local Path Provisioner. Inclut des playbooks modulaires et un processus de désinstallation complet.",
+        "technologies": [
+          { "name": "Ansible" },
+          { "name": "Kubernetes" },
+          { "name": "Docker" },
+          { "name": "Calico" },
+          { "name": "Linux" },
+          { "name": "Bash" }
+        ],
+        "visual": "kubernetes",
+        "repository": "https://github.com/habibdrira/k8s-cluster-bootstrap-ansible",
+        "featured": false,
+        "order": 6
+      },
+      {
+        "id": "project-nexts3uploader",
+        "slug": "nexts3uploader",
+        "title": "Gestionnaire de stockage Cloud AWS S3 avec Next.js",
+        "category": "Cloud · AWS & Next.js",
+        "year": "2025",
+        "description": "Application web full-stack développée avec Next.js, TypeScript et Tailwind CSS pour la gestion et le transfert de fichiers sur AWS S3.\n\nIntégration directe de l’AWS SDK v3 pour le téléversement direct d’objets, le listage des fichiers du bucket et la gestion des permissions IAM avec gestion robuste des erreurs et politiques de sécurité moindres privilèges.",
+        "technologies": [
+          { "name": "Next.js" },
+          { "name": "TypeScript" },
+          { "name": "AWS" },
+          { "name": "Tailwind CSS" }
+        ],
+        "visual": "cloud",
+        "repository": "https://github.com/habibdrira/NextS3Uploader",
+        "featured": false,
+        "order": 7
       },
       {
         "id": "project-fleetman-kubernetes",
@@ -203,7 +266,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "kubernetes",
         "repository": "https://github.com/Habibdrira/fleetman-k8s",
         "featured": true,
-        "order": 5
+        "order": 8
       },
       {
         "id": "project-microservices-corebanking",
@@ -241,7 +304,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "pipeline",
         "repository": "https://github.com/Habibdrira/microservices-corebanking",
         "featured": true,
-        "order": 6
+        "order": 9
       },
       {
         "id": "project-gestion-employes-laravel",
@@ -270,7 +333,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/Habibdrira/Gestion-Employee-Laravel",
         "featured": true,
-        "order": 7
+        "order": 10
       },
       {
         "id": "project-agriculture-precision",
@@ -296,7 +359,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "pipeline",
         "repository": "https://github.com/habibdrira/Plateforme-Agricole-de-Precision",
         "featured": false,
-        "order": 8
+        "order": 11
       },
       {
         "id": "project-plateforme-elearning",
@@ -331,7 +394,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/habibdrira/E-learning-plateforme",
         "featured": false,
-        "order": 9
+        "order": 12
       },
       {
         "id": "project-pacman-c-sdl",
@@ -351,7 +414,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/habibdrira/pacman-sdl2",
         "featured": false,
-        "order": 10
+        "order": 13
       },
       {
         "id": "project-medina-tunis-ux-ui",
@@ -368,7 +431,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/habibdrira/Exploration-Gamifie-UX-UI",
         "featured": false,
-        "order": 11
+        "order": 14
       },
       {
         "id": "project-controle-acces-easytek",
@@ -394,7 +457,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "pipeline",
         "repository": "https://github.com/habibdrira/Panneau-de-controle-dacces",
         "featured": false,
-        "order": 12
+        "order": 15
       },
       {
         "id": "project-site-concours-springboot-angular",
@@ -415,7 +478,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/habibdrira/Site-Concours-Springboot-Angular",
         "featured": false,
-        "order": 13
+        "order": 16
       },
       {
         "id": "project-chatbot-arabe",
@@ -435,7 +498,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "pipeline",
         "repository": "https://github.com/habibdrira/Chatbot-en-arabe",
         "featured": false,
-        "order": 14
+        "order": 17
       }
     ],
     "skills": [
@@ -447,7 +510,8 @@ export const contentData: Record<Locale, LocaleContent> = {
           { "name": "AWS" },
           { "name": "Microsoft Azure" },
           { "name": "Oracle Cloud" },
-          { "name": "OpenStack" }
+          { "name": "OpenStack" },
+          { "name": "LocalStack" }
         ],
         "order": 1
       },
@@ -459,6 +523,7 @@ export const contentData: Record<Locale, LocaleContent> = {
           { "name": "Docker" },
           { "name": "Docker Compose" },
           { "name": "Kubernetes" },
+          { "name": "K3s" },
           { "name": "Helm" },
           { "name": "OpenShift" }
         ],
@@ -513,6 +578,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "title": "Langages & scripting",
         "icon": "code",
         "items": [
+          { "name": "Go" },
           { "name": "Python" },
           { "name": "Bash" },
           { "name": "Java" },
@@ -604,15 +670,15 @@ export const contentData: Record<Locale, LocaleContent> = {
       {
         "id": "exp-1",
         "company": "Vayetek",
-        "title": "Stage de fin d’études · Cloud & DevOps",
-        "period": "Fév. — Juin 2026",
-        "description": "Conception d’une plateforme interne de CI/CD et de déploiement automatisé.",
+        "title": "Stage de fin d’études – DevOps & Platform Engineering",
+        "period": "Janv. — Juil. 2026",
+        "description": "Conception et développement d'une plateforme interne de Platform Engineering pour centraliser les pipelines CI/CD et automatiser les déploiements applicatifs.",
         "highlights": [
           {
-            "text": "Backend NestJS, frontend Next.js et intégration GitLab CI/CD."
+            "text": "Automatisation de la configuration et de la préparation des serveurs VPS via des playbooks Ansible (gestion des clés SSH, installation des dépendances et sécurisation)."
           },
           {
-            "text": "Automatisation des VPS avec Ansible et gestion des applications Docker."
+            "text": "Intégration de Docker API, Redis et BullMQ pour l'orchestration et l'exécution asynchrone des tâches conteneurisées, avec webhooks GitLab/GitHub et stack NestJS / Next.js."
           }
         ],
         "order": 1
@@ -620,15 +686,15 @@ export const contentData: Record<Locale, LocaleContent> = {
       {
         "id": "exp-2",
         "company": "Ningen",
-        "title": "Stage d’été · DevOps",
+        "title": "Stage Ingénieur Cloud & DevOps",
         "period": "Août — Sept. 2025",
-        "description": "Déploiement d’un CRM microservices sur Kubernetes.",
+        "description": "Déploiement et orchestration d'une architecture CRM basée sur des microservices dans un cluster Kubernetes.",
         "highlights": [
           {
-            "text": "Pipeline Jenkins pour le build, les tests et le déploiement."
+            "text": "Mise en place de pipelines CI/CD sous Jenkins pour automatiser le build, les tests et le déploiement continu."
           },
           {
-            "text": "Supervision avec Prometheus et Grafana."
+            "text": "Configuration de la supervision et des tableaux de bord d'observabilité avec Prometheus et Grafana."
           }
         ],
         "order": 2
@@ -636,15 +702,12 @@ export const contentData: Record<Locale, LocaleContent> = {
       {
         "id": "exp-3",
         "company": "Centre National de l’Informatique",
-        "title": "Stage d’été · Développement backend",
+        "title": "Stage Développeur Backend",
         "period": "Août — Sept. 2024",
-        "description": "Développement d’un portail de gestion des concours et candidatures.",
+        "description": "Développement des APIs REST d'une plateforme web de gestion des concours et candidatures avec Spring Boot et PostgreSQL.",
         "highlights": [
           {
-            "text": "Backend Spring Boot et base de données PostgreSQL."
-          },
-          {
-            "text": "Gestion des candidatures et sécurisation des données."
+            "text": "Implémentation des fonctionnalités métiers et sécurisation des accès aux données des candidats."
           }
         ],
         "order": 3
@@ -780,6 +843,30 @@ export const contentData: Record<Locale, LocaleContent> = {
     },
     "projects": [
       {
+        "id": "project-cloudvault-gitops-platform",
+        "slug": "cloudvault-gitops-platform",
+        "title": "Cloud-Native GitOps, DevSecOps & SRE Platform (CloudVault)",
+        "category": "GitOps & DevSecOps · Kubernetes",
+        "year": "2026",
+        "description": "High-resilience enterprise document platform orchestrated end-to-end with GitOps and SRE principles.\n\nAutomated provisioning of a multi-node Kubernetes (K3s) cluster and S3/IAM storage using Ansible and Terraform (Remote State S3, AES256 encryption, FinOps), continuously reconciled via Argo CD (App-of-Apps). Implements high availability (HPA, PDB), Zero-Trust security (NetworkPolicies default-deny, Go Distroless containers, Trivy 0-CVE CI scans), and SRE observability (Prometheus Golden Signals, Grafana as Code).",
+        "technologies": [
+          { "name": "Kubernetes" },
+          { "name": "Argo CD" },
+          { "name": "Terraform" },
+          { "name": "Ansible" },
+          { "name": "Go" },
+          { "name": "Prometheus" },
+          { "name": "Grafana" },
+          { "name": "Trivy" },
+          { "name": "GitHub Actions" },
+          { "name": "LocalStack" }
+        ],
+        "visual": "kubernetes",
+        "repository": "https://github.com/habibdrira/cloudvault-gitops-platform",
+        "featured": true,
+        "order": 1
+      },
+      {
         "id": "project-plateforme-devops",
         "slug": "plateforme-devops",
         "title": "CI/CD and automated deployment platform",
@@ -814,8 +901,9 @@ export const contentData: Record<Locale, LocaleContent> = {
         ],
         "visual": "pipeline",
         "website": "https://deployarc.tech/",
+        "repository": "https://github.com/deployarc/deployarc",
         "featured": true,
-        "order": 1
+        "order": 2
       },
       {
         "id": "project-crm-kubernetes",
@@ -847,7 +935,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "kubernetes",
         "repository": "https://github.com/Habibdrira/CRM-system-go-microservices",
         "featured": true,
-        "order": 2
+        "order": 3
       },
       {
         "id": "project-docker-control-panel",
@@ -876,7 +964,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/Habibdrira/saas-control-panel",
         "featured": true,
-        "order": 3
+        "order": 4
       },
       {
         "id": "project-cloud-prive-openstack",
@@ -884,7 +972,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "title": "Private OpenStack cloud infrastructure",
         "category": "Infrastructure · OpenStack",
         "year": "Lab",
-        "description": "Deployment of a private OpenStack cloud using DevStack on Ubuntu Server. The configuration covers Keystone for identity, Nova for compute, Neutron for networking, Glance for images and Cinder for storage.\n\nThe project includes networks, subnets, routers, security groups and volumes, followed by virtual machine deployment across multiple projects. Terraform and Ansible automation complement infrastructure management using an Infrastructure as Code approach.",
+        "description": "Distributed deployment of a private multi-tenant Cloud separating control and compute planes (Keystone, Nova, Neutron, Glance, Cinder).\n\nAutomated service installation and configuration with Ansible playbooks and roles. Implemented virtual network routing and inter-project isolation under Open vSwitch (OVS) with KVM hypervisor.",
         "technologies": [
           {
             "name": "OpenStack"
@@ -893,7 +981,7 @@ export const contentData: Record<Locale, LocaleContent> = {
             "name": "Ubuntu Server"
           },
           {
-            "name": "DevStack"
+            "name": "Ansible"
           },
           {
             "name": "Neutron"
@@ -907,7 +995,45 @@ export const contentData: Record<Locale, LocaleContent> = {
         ],
         "visual": "cloud",
         "featured": true,
-        "order": 4
+        "order": 5
+      },
+      {
+        "id": "project-k8s-cluster-bootstrap-ansible",
+        "slug": "k8s-cluster-bootstrap-ansible",
+        "title": "Kubernetes Cluster Bootstrap with Ansible",
+        "category": "Infrastructure as Code · Kubernetes",
+        "year": "2026",
+        "description": "Automated and 100% idempotent deployment of a production-ready Kubernetes multi-node cluster (1 Master + N Workers) using Ansible.\n\nFull automation of Linux system requirements (kernel modules, sysctl, swap disabled), Docker runtime and cri-dockerd setup, control plane bootstrap with kubeadm, Calico CNI networking, and Local Path Provisioner default storage class. Features modular Ansible roles and a complete uninstall workflow.",
+        "technologies": [
+          { "name": "Ansible" },
+          { "name": "Kubernetes" },
+          { "name": "Docker" },
+          { "name": "Calico" },
+          { "name": "Linux" },
+          { "name": "Bash" }
+        ],
+        "visual": "kubernetes",
+        "repository": "https://github.com/habibdrira/k8s-cluster-bootstrap-ansible",
+        "featured": false,
+        "order": 6
+      },
+      {
+        "id": "project-nexts3uploader",
+        "slug": "nexts3uploader",
+        "title": "AWS S3 Cloud Storage Manager with Next.js",
+        "category": "Cloud · AWS & Next.js",
+        "year": "2025",
+        "description": "Full-stack web application built with Next.js, TypeScript, and Tailwind CSS for file management on AWS S3.\n\nDirect integration with AWS SDK v3 for secure object uploads, bucket file listing, and IAM permission management with robust error handling and least-privilege access policies.",
+        "technologies": [
+          { "name": "Next.js" },
+          { "name": "TypeScript" },
+          { "name": "AWS" },
+          { "name": "Tailwind CSS" }
+        ],
+        "visual": "cloud",
+        "repository": "https://github.com/habibdrira/NextS3Uploader",
+        "featured": false,
+        "order": 7
       },
       {
         "id": "project-fleetman-kubernetes",
@@ -936,7 +1062,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "kubernetes",
         "repository": "https://github.com/Habibdrira/fleetman-k8s",
         "featured": true,
-        "order": 5
+        "order": 8
       },
       {
         "id": "project-microservices-corebanking",
@@ -974,7 +1100,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "pipeline",
         "repository": "https://github.com/Habibdrira/microservices-corebanking",
         "featured": true,
-        "order": 6
+        "order": 9
       },
       {
         "id": "project-gestion-employes-laravel",
@@ -1003,7 +1129,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/Habibdrira/Gestion-Employee-Laravel",
         "featured": true,
-        "order": 7
+        "order": 10
       },
       {
         "id": "project-agriculture-precision",
@@ -1029,7 +1155,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "pipeline",
         "repository": "https://github.com/habibdrira/Plateforme-Agricole-de-Precision",
         "featured": false,
-        "order": 8
+        "order": 11
       },
       {
         "id": "project-plateforme-elearning",
@@ -1064,7 +1190,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/habibdrira/E-learning-plateforme",
         "featured": false,
-        "order": 9
+        "order": 12
       },
       {
         "id": "project-pacman-c-sdl",
@@ -1084,7 +1210,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/habibdrira/pacman-sdl2",
         "featured": false,
-        "order": 10
+        "order": 13
       },
       {
         "id": "project-medina-tunis-ux-ui",
@@ -1101,7 +1227,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/habibdrira/Exploration-Gamifie-UX-UI",
         "featured": false,
-        "order": 11
+        "order": 14
       },
       {
         "id": "project-controle-acces-easytek",
@@ -1127,7 +1253,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "pipeline",
         "repository": "https://github.com/habibdrira/Panneau-de-controle-dacces",
         "featured": false,
-        "order": 12
+        "order": 15
       },
       {
         "id": "project-site-concours-springboot-angular",
@@ -1148,7 +1274,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/habibdrira/Site-Concours-Springboot-Angular",
         "featured": false,
-        "order": 13
+        "order": 16
       },
       {
         "id": "project-chatbot-arabe",
@@ -1168,7 +1294,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "pipeline",
         "repository": "https://github.com/habibdrira/Chatbot-en-arabe",
         "featured": false,
-        "order": 14
+        "order": 17
       }
     ],
     "skills": [
@@ -1180,7 +1306,8 @@ export const contentData: Record<Locale, LocaleContent> = {
           { "name": "AWS" },
           { "name": "Microsoft Azure" },
           { "name": "Oracle Cloud" },
-          { "name": "OpenStack" }
+          { "name": "OpenStack" },
+          { "name": "LocalStack" }
         ],
         "order": 1
       },
@@ -1192,6 +1319,7 @@ export const contentData: Record<Locale, LocaleContent> = {
           { "name": "Docker" },
           { "name": "Docker Compose" },
           { "name": "Kubernetes" },
+          { "name": "K3s" },
           { "name": "Helm" },
           { "name": "OpenShift" }
         ],
@@ -1246,6 +1374,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "title": "Languages & Scripting",
         "icon": "code",
         "items": [
+          { "name": "Go" },
           { "name": "Python" },
           { "name": "Bash" },
           { "name": "Java" },
@@ -1337,15 +1466,15 @@ export const contentData: Record<Locale, LocaleContent> = {
       {
         "id": "exp-1",
         "company": "Vayetek",
-        "title": "Final-year internship · Cloud & DevOps",
-        "period": "Feb — Jun 2026",
-        "description": "Built an internal CI/CD and automated deployment platform.",
+        "title": "Final-year Internship – DevOps & Platform Engineering",
+        "period": "Jan — Jul 2026",
+        "description": "Designed and built an internal Platform Engineering portal to centralise CI/CD pipelines and automate application deployments.",
         "highlights": [
           {
-            "text": "NestJS backend, Next.js frontend and GitLab CI/CD integration."
+            "text": "Automated VPS server configuration and provisioning using Ansible playbooks (SSH key lifecycle, dependencies, and system hardening)."
           },
           {
-            "text": "VPS automation with Ansible and Docker application management."
+            "text": "Integrated Docker API, Redis, and BullMQ for asynchronous containerized task execution, featuring GitLab/GitHub webhooks with NestJS and Next.js."
           }
         ],
         "order": 1
@@ -1353,15 +1482,15 @@ export const contentData: Record<Locale, LocaleContent> = {
       {
         "id": "exp-2",
         "company": "Ningen",
-        "title": "Summer internship · DevOps",
+        "title": "Cloud & DevOps Engineer Intern",
         "period": "Aug — Sep 2025",
-        "description": "Deployed a microservices CRM on Kubernetes.",
+        "description": "Deployed and orchestrated a microservices-based CRM architecture on Kubernetes.",
         "highlights": [
           {
-            "text": "Jenkins pipeline for build, test and deployment."
+            "text": "Engineered Jenkins CI/CD pipelines for automated builds, automated testing, and continuous deployment."
           },
           {
-            "text": "Monitoring with Prometheus and Grafana."
+            "text": "Configured end-to-end monitoring and SRE observability dashboards with Prometheus and Grafana."
           }
         ],
         "order": 2
@@ -1369,15 +1498,12 @@ export const contentData: Record<Locale, LocaleContent> = {
       {
         "id": "exp-3",
         "company": "Centre National de l’Informatique",
-        "title": "Summer internship · Backend development",
+        "title": "Backend Developer Intern",
         "period": "Aug — Sep 2024",
-        "description": "Developed a portal for competitions and applications.",
+        "description": "Developed REST APIs for a web-based examination and job application management platform using Spring Boot and PostgreSQL.",
         "highlights": [
           {
-            "text": "Spring Boot backend and PostgreSQL database."
-          },
-          {
-            "text": "Application management and data protection features."
+            "text": "Implemented core business features and secured candidate data access controls."
           }
         ],
         "order": 3

@@ -11,12 +11,15 @@ const logos: Record<string, string> = {
   'oracle cloud (oci)': 'oracle',
   oci: 'oracle',
   openstack: 'openstack',
+  localstack: 'amazonwebservices',
 
   // Containers & Orchestration
   docker: 'docker',
   'docker compose': 'docker',
   kubernetes: 'kubernetes',
   k8s: 'kubernetes',
+  k3s: 'kubernetes',
+  'kubernetes (k3s)': 'kubernetes',
   helm: 'helm',
   openshift: 'redhatopenshift',
   'red hat openshift': 'redhatopenshift',
@@ -58,8 +61,11 @@ const logos: Record<string, string> = {
   'tcp/ip': 'network',
   vlan: 'network',
   ospf: 'network',
+  calico: 'network',
 
   // Languages & Scripting
+  go: 'go',
+  golang: 'go',
   python: 'python',
   bash: 'bash',
   java: 'java',
