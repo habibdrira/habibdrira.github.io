@@ -71,12 +71,37 @@ export const contentData: Record<Locale, LocaleContent> = {
         "order": 1
       },
       {
+        "id": "project-sovrack",
+        "slug": "sovrack",
+        "title": "Sovrack — PaaS auto-hébergé et orchestration multi-serveurs",
+        "category": "PaaS & Orchestration · Sovrack",
+        "year": "2026",
+        "description": "Plateforme PaaS open-core auto-hébergée qui redonne la pleine souveraineté sur les VPS et serveurs bare-metal, sans dépendance aux hyperscalers. Elle réunit le déploiement d’applications et de bases de données, la gestion d’une flotte de serveurs et l’automatisation des builds Git depuis une console unique.\n\nLe cœur associe un backend NestJS, une interface Next.js et PostgreSQL, avec Redis et BullMQ pour les files de tâches. Les builds multi-moteurs (Dockerfile, Nixpacks, SPA statique) reposent sur Docker Buildx, tandis qu’Ansible provisionne les serveurs via SSH. La plateforme inclut des environnements de staging isolés, des certificats TLS Let’s Encrypt automatiques, un terminal SSH et des logs temps réel via WebSocket, ainsi qu’une sécurité multi-tenant avec RBAC et MFA TOTP.",
+        "technologies": [
+          { "name": "NestJS" },
+          { "name": "Next.js" },
+          { "name": "PostgreSQL" },
+          { "name": "Redis" },
+          { "name": "BullMQ" },
+          { "name": "Docker" },
+          { "name": "Ansible" },
+          { "name": "Nixpacks" },
+          { "name": "TypeScript" },
+          { "name": "WebSocket" }
+        ],
+        "visual": "pipeline",
+        "website": "https://sovrack.com/",
+        "repository": "https://github.com/sovrack/sovrack",
+        "featured": true,
+        "order": 2
+      },
+      {
         "id": "project-plateforme-devops",
         "slug": "plateforme-devops",
         "title": "Plateforme CI/CD et déploiement automatisé",
         "category": "Platform Engineering · Vayetek",
         "year": "2026",
-        "description": "Développée lors de mon projet de fin d’études chez Vayetek, de février à juin 2026, cette plateforme interne centralise la gestion des projets, des pipelines CI/CD et des déploiements. Elle associe un backend NestJS, une interface Next.js et PostgreSQL pour suivre les applications et leurs environnements.\n\nL’intégration de GitLab CI/CD et des webhooks GitLab/GitHub permet de piloter les tâches de déploiement, orchestrées avec Redis et BullMQ. Ansible automatise la préparation des VPS, les accès SSH et l’installation des outils, tandis que la Docker API permet de gérer les applications avec Docker et Docker Compose depuis la plateforme.",
+        "description": "Développée lors de mon projet de fin d’études chez Vayetek, de février à juin 2026, cette plateforme interne centralise la gestion des projets, des pipelines CI/CD et des déploiements. Elle associe un backend NestJS, une interface Next.js et PostgreSQL pour suivre les applications et leurs environnements.\n\nL’intégration de GitLab CI/CD et des webhooks GitLab permet de piloter les tâches de déploiement, orchestrées avec Redis et BullMQ. Ansible automatise la préparation des VPS, les accès SSH et l’installation des outils, tandis que la Docker API permet de gérer les applications avec Docker et Docker Compose depuis la plateforme.",
         "technologies": [
           {
             "name": "NestJS"
@@ -104,10 +129,8 @@ export const contentData: Record<Locale, LocaleContent> = {
           }
         ],
         "visual": "pipeline",
-        "website": "https://deployarc.tech/",
-        "repository": "https://github.com/deployarc/deployarc",
         "featured": true,
-        "order": 2
+        "order": 3
       },
       {
         "id": "project-crm-kubernetes",
@@ -139,7 +162,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "kubernetes",
         "repository": "https://github.com/Habibdrira/CRM-system-go-microservices",
         "featured": true,
-        "order": 3
+        "order": 4
       },
       {
         "id": "project-docker-control-panel",
@@ -168,7 +191,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/Habibdrira/saas-control-panel",
         "featured": true,
-        "order": 4
+        "order": 5
       },
       {
         "id": "project-cloud-prive-openstack",
@@ -199,7 +222,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         ],
         "visual": "cloud",
         "featured": true,
-        "order": 5
+        "order": 6
       },
       {
         "id": "project-k8s-cluster-bootstrap-ansible",
@@ -219,7 +242,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "kubernetes",
         "repository": "https://github.com/habibdrira/k8s-cluster-bootstrap-ansible",
         "featured": false,
-        "order": 6
+        "order": 7
       },
       {
         "id": "project-nexts3uploader",
@@ -237,7 +260,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "cloud",
         "repository": "https://github.com/habibdrira/NextS3Uploader",
         "featured": false,
-        "order": 7
+        "order": 8
       },
       {
         "id": "project-fleetman-kubernetes",
@@ -266,7 +289,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "kubernetes",
         "repository": "https://github.com/Habibdrira/fleetman-k8s",
         "featured": true,
-        "order": 8
+        "order": 9
       },
       {
         "id": "project-microservices-corebanking",
@@ -304,7 +327,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "pipeline",
         "repository": "https://github.com/Habibdrira/microservices-corebanking",
         "featured": true,
-        "order": 9
+        "order": 10
       },
       {
         "id": "project-gestion-employes-laravel",
@@ -333,7 +356,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/Habibdrira/Gestion-Employee-Laravel",
         "featured": true,
-        "order": 10
+        "order": 11
       },
       {
         "id": "project-agriculture-precision",
@@ -359,7 +382,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "pipeline",
         "repository": "https://github.com/habibdrira/Plateforme-Agricole-de-Precision",
         "featured": false,
-        "order": 11
+        "order": 12
       },
       {
         "id": "project-plateforme-elearning",
@@ -394,7 +417,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/habibdrira/E-learning-plateforme",
         "featured": false,
-        "order": 12
+        "order": 13
       },
       {
         "id": "project-pacman-c-sdl",
@@ -414,7 +437,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/habibdrira/pacman-sdl2",
         "featured": false,
-        "order": 13
+        "order": 14
       },
       {
         "id": "project-medina-tunis-ux-ui",
@@ -431,7 +454,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/habibdrira/Exploration-Gamifie-UX-UI",
         "featured": false,
-        "order": 14
+        "order": 15
       },
       {
         "id": "project-controle-acces-easytek",
@@ -457,7 +480,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "pipeline",
         "repository": "https://github.com/habibdrira/Panneau-de-controle-dacces",
         "featured": false,
-        "order": 15
+        "order": 16
       },
       {
         "id": "project-site-concours-springboot-angular",
@@ -478,7 +501,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/habibdrira/Site-Concours-Springboot-Angular",
         "featured": false,
-        "order": 16
+        "order": 17
       },
       {
         "id": "project-chatbot-arabe",
@@ -498,7 +521,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "pipeline",
         "repository": "https://github.com/habibdrira/Chatbot-en-arabe",
         "featured": false,
-        "order": 17
+        "order": 18
       }
     ],
     "skills": [
@@ -867,12 +890,37 @@ export const contentData: Record<Locale, LocaleContent> = {
         "order": 1
       },
       {
+        "id": "project-sovrack",
+        "slug": "sovrack",
+        "title": "Sovrack — Self-hosted PaaS & multi-server orchestration",
+        "category": "PaaS & Orchestration · Sovrack",
+        "year": "2026",
+        "description": "An open-core, self-hosted PaaS that gives back full sovereignty over VPS and bare-metal servers, with no dependency on hyperscalers. It brings application and database deployments, server fleet management and automated Git builds together in a single console.\n\nThe core combines a NestJS backend, a Next.js interface and PostgreSQL, with Redis and BullMQ for job queues. Multi-engine builds (Dockerfile, Nixpacks, static SPA) run on Docker Buildx, while Ansible provisions servers over SSH. The platform includes isolated staging environments, automatic Let’s Encrypt TLS certificates, an in-browser SSH terminal and real-time logs over WebSocket, plus multi-tenant security with RBAC and TOTP MFA.",
+        "technologies": [
+          { "name": "NestJS" },
+          { "name": "Next.js" },
+          { "name": "PostgreSQL" },
+          { "name": "Redis" },
+          { "name": "BullMQ" },
+          { "name": "Docker" },
+          { "name": "Ansible" },
+          { "name": "Nixpacks" },
+          { "name": "TypeScript" },
+          { "name": "WebSocket" }
+        ],
+        "visual": "pipeline",
+        "website": "https://sovrack.com/",
+        "repository": "https://github.com/sovrack/sovrack",
+        "featured": true,
+        "order": 2
+      },
+      {
         "id": "project-plateforme-devops",
         "slug": "plateforme-devops",
         "title": "CI/CD and automated deployment platform",
         "category": "Platform Engineering · Vayetek",
         "year": "2026",
-        "description": "Developed during my final-year internship at Vayetek, from February to June 2026, this internal platform centralises projects, CI/CD pipelines and deployments. A NestJS backend, a Next.js interface and PostgreSQL bring application and environment tracking into one place.\n\nGitLab CI/CD and GitLab/GitHub webhooks trigger deployment tasks orchestrated with Redis and BullMQ. Ansible automates VPS preparation, SSH access and tool installation, while the Docker API manages applications through Docker and Docker Compose.",
+        "description": "Developed during my final-year internship at Vayetek, from February to June 2026, this internal platform centralises projects, CI/CD pipelines and deployments. A NestJS backend, a Next.js interface and PostgreSQL bring application and environment tracking into one place.\n\nGitLab CI/CD and GitLab webhooks trigger deployment tasks orchestrated with Redis and BullMQ. Ansible automates VPS preparation, SSH access and tool installation, while the Docker API manages applications through Docker and Docker Compose.",
         "technologies": [
           {
             "name": "NestJS"
@@ -900,10 +948,8 @@ export const contentData: Record<Locale, LocaleContent> = {
           }
         ],
         "visual": "pipeline",
-        "website": "https://deployarc.tech/",
-        "repository": "https://github.com/deployarc/deployarc",
         "featured": true,
-        "order": 2
+        "order": 3
       },
       {
         "id": "project-crm-kubernetes",
@@ -935,7 +981,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "kubernetes",
         "repository": "https://github.com/Habibdrira/CRM-system-go-microservices",
         "featured": true,
-        "order": 3
+        "order": 4
       },
       {
         "id": "project-docker-control-panel",
@@ -964,7 +1010,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/Habibdrira/saas-control-panel",
         "featured": true,
-        "order": 4
+        "order": 5
       },
       {
         "id": "project-cloud-prive-openstack",
@@ -995,7 +1041,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         ],
         "visual": "cloud",
         "featured": true,
-        "order": 5
+        "order": 6
       },
       {
         "id": "project-k8s-cluster-bootstrap-ansible",
@@ -1015,7 +1061,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "kubernetes",
         "repository": "https://github.com/habibdrira/k8s-cluster-bootstrap-ansible",
         "featured": false,
-        "order": 6
+        "order": 7
       },
       {
         "id": "project-nexts3uploader",
@@ -1033,7 +1079,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "cloud",
         "repository": "https://github.com/habibdrira/NextS3Uploader",
         "featured": false,
-        "order": 7
+        "order": 8
       },
       {
         "id": "project-fleetman-kubernetes",
@@ -1062,7 +1108,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "kubernetes",
         "repository": "https://github.com/Habibdrira/fleetman-k8s",
         "featured": true,
-        "order": 8
+        "order": 9
       },
       {
         "id": "project-microservices-corebanking",
@@ -1100,7 +1146,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "pipeline",
         "repository": "https://github.com/Habibdrira/microservices-corebanking",
         "featured": true,
-        "order": 9
+        "order": 10
       },
       {
         "id": "project-gestion-employes-laravel",
@@ -1129,7 +1175,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/Habibdrira/Gestion-Employee-Laravel",
         "featured": true,
-        "order": 10
+        "order": 11
       },
       {
         "id": "project-agriculture-precision",
@@ -1155,7 +1201,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "pipeline",
         "repository": "https://github.com/habibdrira/Plateforme-Agricole-de-Precision",
         "featured": false,
-        "order": 11
+        "order": 12
       },
       {
         "id": "project-plateforme-elearning",
@@ -1190,7 +1236,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/habibdrira/E-learning-plateforme",
         "featured": false,
-        "order": 12
+        "order": 13
       },
       {
         "id": "project-pacman-c-sdl",
@@ -1210,7 +1256,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/habibdrira/pacman-sdl2",
         "featured": false,
-        "order": 13
+        "order": 14
       },
       {
         "id": "project-medina-tunis-ux-ui",
@@ -1227,7 +1273,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/habibdrira/Exploration-Gamifie-UX-UI",
         "featured": false,
-        "order": 14
+        "order": 15
       },
       {
         "id": "project-controle-acces-easytek",
@@ -1253,7 +1299,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "pipeline",
         "repository": "https://github.com/habibdrira/Panneau-de-controle-dacces",
         "featured": false,
-        "order": 15
+        "order": 16
       },
       {
         "id": "project-site-concours-springboot-angular",
@@ -1274,7 +1320,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "containers",
         "repository": "https://github.com/habibdrira/Site-Concours-Springboot-Angular",
         "featured": false,
-        "order": 16
+        "order": 17
       },
       {
         "id": "project-chatbot-arabe",
@@ -1294,7 +1340,7 @@ export const contentData: Record<Locale, LocaleContent> = {
         "visual": "pipeline",
         "repository": "https://github.com/habibdrira/Chatbot-en-arabe",
         "featured": false,
-        "order": 17
+        "order": 18
       }
     ],
     "skills": [
